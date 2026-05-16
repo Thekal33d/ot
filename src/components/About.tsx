@@ -31,20 +31,24 @@ export default function About() {
                         About OT
                     </h2>
                     <p className="mt-4 text-paper/90 leading-relaxed">
-                        I'm a blockchain developer and educator with hands‑on
-                        experience shipping dApps to mainnet, leading technical
-                        teams, and growing developer communities. My strengths
-                        span smart contract engineering, frontend architecture,
-                        and protocol integrations—always with a focus on secure,
-                        scalable Web3 apps.
+                        Full-stack Web3 engineer with a track record of shipping
+                        production dApps, winning competitive hackathons, and
+                        leading blockchain education programmes across Nigeria.
+                        Core strengths span smart contract engineering (Solidity,
+                        Cairo), frontend architecture (React/Next.js), and deep
+                        protocol integration across EVM, Starknet, Celo, Somnia,
+                        and Base.
                     </p>
                     <p className="mt-4 text-paper/90 leading-relaxed">
-                        Beyond development, I run workshops and bootcamps on
-                        smart contracts, The Graph, and L2s like Starknet. I’ve
-                        spoken at Devcon satellite events, GitHub onboarding
-                        meetups, and helped introduce projects like Linera to
-                        the Nigerian tech ecosystem. I thrive in open‑source,
-                        collaborative spaces and ship with impact.
+                        I build complete products — from contract design to
+                        pixel-level UI — and have independently designed and
+                        deployed competitive on-chain games, prediction markets,
+                        and AI-powered platforms from zero to mainnet.
+                    </p>
+                    <p className="mt-4 text-paper/90 leading-relaxed font-semibold">
+                        Top 0.1% contributor on OnlyDust — ranked 67th globally
+                        across thousands of Web3 open source developers.
+                        Maintains two active Web3 open source projects.
                     </p>
                     <div className="mt-6 flex flex-wrap gap-3 text-sm">
                         <a

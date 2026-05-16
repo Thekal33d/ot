@@ -1,17 +1,18 @@
 import Section from './Section'
 
 const awards = [
-  { when: '09/2023', title: 'Grand Prize Bounty – ConsenSys NAVH', details: 'Built “Verbal,” a language learning DApp with AI + blockchain' },
-  { when: '03/11/2023', title: 'Runner Up – Digital Identity Hackathon (JP Morgan & Onyz)', details: 'Led ideation and Magic SDK integration' },
-  { when: '06/2023', title: 'Chainlink Spring – Top‑Quality Prize', details: 'Created “tokenWordle” with staking + rewards' },
-  { when: '06/2023', title: 'Masa x Celo – Prize Pool Winner', details: 'Built “Soul‑send” using Masa Soulnames' },
-  { when: '10/2022', title: 'Winner – CoLab & DFS Kaduna', details: '“Kudina” thrift collection for rural women' },
-  { when: '09/2022', title: 'Winner – Africa’s Talking (Renewable Energy)', details: 'IGEFS USSD system for green energy discovery' },
-  { when: '07/2022', title: 'Winner – Blockheader Web3 & Filecoin', details: 'Multi‑DApp: ticketing, land registry, IPFS uploads' }
+  { when: "11/2025", title: "ETHGlobal – Best Use of Symbiotic Relay SDK (5th) + EVVM Chain (3rd)", details: "Dual-prize winner at ETHGlobal: 5th place Best Use of Symbiotic Relay SDK and 3rd place Best Use of EVVM Chain" },
+  { when: "09/2023", title: "Grand Prize – ConsenSys NAVH Hackathon", details: "Grand Prize winner among 400+ participants. Built Verbal, a language learning DApp with AI + blockchain" },
+  { when: "03/2023", title: "Runner Up – JP Morgan x Onyz Digital Identity Hackathon", details: "Runner Up – Best Use Case & Integration of Magic. Led ideation and Magic SDK integration" },
+  { when: "06/2023", title: "Chainlink Spring – Top-Quality Prize", details: "Created tokenWordle with staking + rewards" },
+  { when: "06/2023", title: "Masa x Celo – Prize Pool Winner", details: "Built Soul-send using Masa Soulnames" },
+  { when: "10/2022", title: "Winner – CoLab & DFS Kaduna (Bill & Melinda Gates Foundation)", details: "Kudina thrift collection for rural women" },
+  { when: "09/2022", title: "Winner – Africa's Talking (Renewable Energy Track)", details: "IGEFS USSD system for green energy discovery" },
+  { when: "07/2022", title: "1st Place – BlockheaderWeb3 x Filecoin Hackathon", details: "Capstone: Multi-DApp covering ticketing, land registry, and IPFS uploads" },
 ]
 
 const speaking = [
-  { where: 'Devcon Thailand Recap – Satellite Events (2024)', role: 'Co‑Organizer & Speaker', notes: 'Sessions on scaling, L2s, AA, and tooling across two states' }
+  { where: "Devcon Thailand Recap – Satellite Events (2024)", role: "Co-Organizer & Speaker", notes: "Sessions on scaling, L2s, AA, and tooling across two states" },
 ]
 
 export default function AwardsSpeaking() {
@@ -42,5 +43,3 @@ export default function AwardsSpeaking() {
     </Section>
   )
 }
-
-
