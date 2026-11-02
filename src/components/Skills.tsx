@@ -1,38 +1,33 @@
-import { motion } from 'framer-motion'
-import Section from './Section'
-
-const groups = [
-  { label: 'Languages', items: ['Solidity', 'Cairo', 'TypeScript', 'JavaScript', 'Python'] },
-  { label: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'wagmi', 'viem', 'RainbowKit', 'EthersJS'] },
-  { label: 'Backend', items: ['Node.js', 'Express', 'FastAPI', 'PostgreSQL', 'Supabase', 'WebSocket'] },
-  { label: 'Web3 / Chains', items: ['EVM', 'Celo', 'Base', 'Somnia', 'Starknet', 'IPFS', 'The Graph', 'Chainlink', 'MiniPay'] },
-  { label: 'Tooling', items: ['Hardhat', 'Foundry', 'Sharp', 'Git', 'GitHub Actions'] },
-  { label: 'Other', items: ['Smart Contract Auditing', 'Blockchain Analytics', 'Bitcoin Protocol Dev', 'Teaching', 'Community'] },
-]
+import { DATA } from '../data'
+const total = DATA.skills.reduce((a, g) => a + g.items.length, 0)
 
 export default function Skills() {
   return (
-    <Section id="skills" className="py-16 md:py-24">
-      <h2 className="font-display text-3xl md:text-4xl font-black">Core Skills</h2>
-      <div className="mt-8 space-y-6">
-        {groups.map((group) => (
-          <div key={group.label}>
-            <p className="font-display font-black text-sm uppercase tracking-widest text-paper/50 mb-3">{group.label}</p>
-            <div className="flex flex-wrap gap-3">
-              {group.items.map((skill) => (
-                <motion.div key={skill} whileHover={{ y: -4, rotate: -1 }} className="group rounded-brutal border-4 border-ink bg-lavender px-4 py-3 text-ink shadow-soft cursor-default">
-                  <div className="text-base font-extrabold">{skill}</div>
-                  <div className="mt-1.5 h-1.5 w-full bg-ink/20">
-                    <div className="h-1.5 bg-coin-mint group-hover:bg-coin-yellow transition-all w-3/4" />
-                  </div>
-                </motion.div>
+    <section id="skills">
+      <div className="section-head">
+        <span className="idx">// 02</span>
+        <span className="title">CORE STACK</span>
+        <span className="meta">{total} TECHNOLOGIES</span>
+      </div>
+      <div className="skill-grid">
+        {DATA.skills.map((g) => (
+          <div className="skill-block" key={g.group}>
+            <div className="skill-head">
+              <span className="name">▸ {g.group}</span>
+              <span className="count">{g.items.length} ITEMS</span>
+            </div>
+            <div className="skill-rows">
+              {g.items.map((s) => (
+                <div className="skill-row" key={s.name}>
+                  <span className="label">{s.name}</span>
+                  <span className="bar"><span className="bar-fill" style={{ width: `${s.level}%` }}></span></span>
+                  <span className="meta">{s.level}% · {s.yrs}y</span>
+                </div>
               ))}
             </div>
           </div>
         ))}
       </div>
-    </Section>
+    </section>
   )
 }
-
-

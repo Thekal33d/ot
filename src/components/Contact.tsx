@@ -1,23 +1,32 @@
-import Section from './Section'
+import { DATA } from '../data'
 
 export default function Contact() {
   return (
-    <footer id="contact" className="border-t-8 border-ink bg-slate-void text-paper">
-      <Section id="contact-inner" className="py-16">
-        <h2 className="font-display text-3xl md:text-4xl font-black">Let’s build something insane.</h2>
-        <p className="mt-2 text-paper/80">DMs open. Inbox ready. Momentum guaranteed.</p>
-        <nav className="mt-6 flex flex-wrap gap-4">
-          <a className="rounded-brutal bg-ink px-4 py-2 shadow-soft hover:translate-y-0.5" href="https://x.com/otaikisadiq" target="_blank" rel="noreferrer">Twitter / X</a>
-          <a className="rounded-brutal bg-ink px-4 py-2 shadow-soft hover:translate-y-0.5" href="https://github.com/Otaiki1" target="_blank" rel="noreferrer">GitHub</a>
-          <a className="rounded-brutal bg-ink px-4 py-2 shadow-soft hover:translate-y-0.5" href="https://linkedin.com/in/abdulsamad-sadiq" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a className="rounded-brutal bg-ink px-4 py-2 shadow-soft hover:translate-y-0.5" href="https://medium.com/@OT41K1" target="_blank" rel="noreferrer">Medium</a>
-          <a className="rounded-brutal bg-ink px-4 py-2 shadow-soft hover:translate-y-0.5" href="https://ot41k1.hashnode.dev" target="_blank" rel="noreferrer">Hashnode</a>
-          <a className="rounded-brutal bg-coin-yellow text-ink px-4 py-2 shadow-soft hover:translate-y-0.5" href="mailto:otaikisadiq2804@gmail.com">Email</a>
-        </nav>
-        <p className="mt-10 text-xs text-paper/60">© {new Date().getFullYear()} OT / Otaiki</p>
-      </Section>
-    </footer>
+    <section id="contact">
+      <div className="section-head">
+        <span className="idx">// 07</span>
+        <span className="title">HANDSHAKE</span>
+        <span className="meta">OPEN INBOUND · LOW LATENCY</span>
+      </div>
+      <div className="footer">
+        <div>
+          <div className="big">LET'S BUILD<br />SOMETHING <span className="g">INSANE</span>.</div>
+          <div className="sub">DMs open. Inbox neat. Momentum guaranteed. Reply within 24h.</div>
+          <div className="links-row" style={{marginTop:18}}>
+            {DATA.links.map((l) => (
+              <a className="link-tile" key={l.label} href={l.label === 'EMAIL' ? `mailto:${l.val}` : '#'}>
+                <span className="ic">{l.ic}</span>{l.label}
+              </a>
+            ))}
+          </div>
+        </div>
+        <div className="footer-meta">
+          <span className="ln">© 2026 OTAIKI · ALL RIGHTS RESERVED</span>
+          <span className="ln">SIGNED · <b>0xOT…7Z3K</b></span>
+          <span className="ln">BUILD <b>26.05.17 · main</b></span>
+          <span className="ln">STATUS <b>● ONLINE</b></span>
+        </div>
+      </div>
+    </section>
   )
 }
-
-

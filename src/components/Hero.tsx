@@ -1,46 +1,44 @@
-import { motion } from 'framer-motion'
-import Section from './Section'
+import Terminal from './Terminal'
+import { DATA } from '../data'
 
 export default function Hero() {
+  const d = DATA.identity
   return (
-    <header className="relative overflow-hidden border-b-8 border-ink bg-lavender text-ink">
-      <Section id="home" className="py-20 md:py-28">
-        <motion.h1
-          initial={{ y: 30, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ type: 'spring', stiffness: 120 }}
-          className="font-display text-5xl md:text-7xl font-black tracking-tight drop-shadow-xl"
-        >
-          OT / Otaiki
-        </motion.h1>
-        <motion.p
-          initial={{ y: 20, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ delay: 0.1 }}
-          className="mt-4 inline-block rounded-brutal bg-coin-yellow px-4 py-2 text-ink text-lg md:text-xl shadow-soft"
-        >
-          Codes for fun. Builds with purpose.
-        </motion.p>
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.2 }}
-          className="mt-6 max-w-2xl text-ink/90 md:text-lg"
-        >
-          I build things that work. I make ideas real. I create for the web — and for fun.
-        </motion.p>
-
-        <div className="mt-8 flex flex-wrap gap-4">
-          <a href="#projects" className="magnetic rounded-brutal bg-ink px-5 py-3 text-paper shadow-soft transition hover:translate-y-0.5 hover:shadow-glow">
-            View Projects
-          </a>
-          <a href="#contact" className="magnetic rounded-brutal bg-coin-mint px-5 py-3 text-ink shadow-soft transition hover:translate-y-0.5 hover:shadow-glow">
-            Let’s build
-          </a>
+    <section id="top">
+      <div className="hero">
+        <div className="hero-grid">
+          <div className="hero-title-block">
+            <div className="hero-coord">
+              <span>LAT <b>09.6139°</b></span>
+              <span>·</span>
+              <span>LON <b>06.5569°</b></span>
+              <span>·</span>
+              <span>NODE <b>OTAIKI-01</b></span>
+            </div>
+            <h1>
+              DESIGN<span className="slash">/</span>ENGINEER<br />
+              <span className="lo">BUILDS·ON·CHAIN.</span>
+            </h1>
+            <p className="hero-sub">
+              I'm <b>Otaiki</b> — a holistic Web3 engineer shipping <i>production dApps</i>, winning <i>hackathons</i>, and teaching blockchain engineering across Nigeria.
+              Strengths: smart-contract engineering (Solidity, Cairo) ↔ frontend craft (React, Next.js) ↔ deep protocol integration across <i>EVM, Starknet, Celo, Base</i>.
+            </p>
+            <div className="hero-stats">
+              {d.stats.map((s) => (
+                <div className="cell" key={s.k}>
+                  <span className="k">{s.k}</span>
+                  <span className="v">{s.v}<span className="u">{s.u}</span></span>
+                </div>
+              ))}
+            </div>
+            <div className="hero-cta-row">
+              <a className="hero-cta primary" href="#projects">VIEW PROJECTS <span className="arrow">→</span></a>
+              <a className="hero-cta ghost" href="#contact">LET'S BUILD <span className="arrow">↗</span></a>
+            </div>
+          </div>
+          <Terminal />
         </div>
-      </Section>
-    </header>
+      </div>
+    </section>
   )
 }
-
-
